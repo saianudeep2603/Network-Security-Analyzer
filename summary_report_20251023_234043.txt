@@ -1,0 +1,18 @@
+==================================================
+📊 NETWORK TRAFFIC SUMMARY
+==================================================
+Total Packets Captured : 135
+Unique Source IPs       : 16
+
+Top 5 Active Source IPs:
+   192.168.0.112        Packets: 67
+   150.171.22.12        Packets: 20
+   142.251.43.142       Packets: 18
+   140.82.114.22        Packets: 6
+   142.250.205.42       Packets: 4
+
+✅ No suspicious activity detected.
+==================================================
+Logs saved in network_log.csv
+Report generated at: 2025-10-23 23:40:43
+==================================================
